@@ -1,0 +1,27 @@
+[
+    {
+        "code": "BJ",
+        "id": 1,
+        "name": "beijing"
+    },
+    {
+        "code": "SH",
+        "id": 2,
+        "name": "shanghai"
+    },
+    {
+        "code": "ZB",
+        "id": 3,
+        "name": "zibo"
+    },
+    {
+        "code": "JN",
+        "id": 4,
+        "name": "jinan"
+    },
+    {
+        "code": "QD",
+        "id": 6,
+        "name": "qingdao"
+    }
+]
